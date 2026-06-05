@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formas de aplicar CSS</title>
+    <!-- Aquí vincular el archivo externo -->
+     <link rel="stylesheet" href="estilos.css">
+    <!-- Aquí agregar el estilo interno -->
+    <style>
+
+        #párrafoInterno {
+            background-color: aquamarine;
+            color: rgb(206, 23, 23);
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <p style="font-size: 16px; font-weight: bold; text-align: right; background-color: black; color: yellow;">Párrafo 1 - Estilizar con CSS inline</p>
+    <p id="párrafoInterno">Párrafo 2 - Estilizar con CSS interno</p>
+    <p id="párrafoExterno">Párrafo 3 - Estilizar con CSS externo</p>
+</body>
+</html>
+
+<!-- La forma más recomendable para un proyecto real es usar el
+ link externo, porque queda más claro, prolijo y pesa menos-->

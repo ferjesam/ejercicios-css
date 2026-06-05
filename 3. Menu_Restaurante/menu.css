@@ -1,0 +1,22 @@
+h2 {
+    border-bottom: 2px solid #eb18e0
+
+}
+
+.plato {
+    padding: 8px;
+    font-size:18px;
+}
+
+.vegetariano {
+    color:green;
+}
+
+#especialidad {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+h1 {
+    text-align:center;
+}

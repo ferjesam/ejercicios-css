@@ -1,0 +1,35 @@
+/* Selector A */
+p { background-color: yellow; }
+ 
+/* Selector B */
+.info { background-color: lightblue; }
+ 
+/* Selector C */
+p.info { background-color: lightgreen; }
+ 
+/* Selector D */
+#mensaje { background-color: salmon; }
+ 
+/* Selector E */
+div p.info { background-color: violet; }
+
+
+/*
+                Selector	           Especificidad (I-C-E)	       Valor 
+           A:p	                                 0-0-1	                 1
+           B: .info	                             0-1-0	                 10
+           C: p.info	                         0-1-1	                 11
+           D: #mensaje	                         1-0-0	                 100
+           E: div p.info	                     0-1-2	                 12
+*/
+
+/*
+    Gana el selector D #mensaje, y aplica el color salmon al párrafo.
+
+Esto es porque id tienen un peso mucho mayor que las clases y los elementos, el selector D tiene un valor de 1-0-0.
+
+Aunque el selector E tiene más componentes, una clase y dos elementos, su especificidad es 0-1-2.
+
+Como 100 es mayor a 12 el id siempre ganará sobre cualquier combinación de clases y elementos.
+
+*/
